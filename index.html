@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="messages.css">
+</head>
+<body>
+    <header>
+        <div class="searchbar" id="searchbar">
+            <svg
+                class="search-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+            >
+                <circle
+                    cx="10"
+                    cy="10"
+                    r="6"
+                    stroke="currentColor"
+                    stroke-width="1.25"
+                />
+                <line
+                    x1="14.5"
+                    y1="14.5"
+                    x2="19"
+                    y2="19"
+                    stroke="currentColor"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                />
+            </svg>
+
+            <span class="placeholder">Rechercher</span>
+
+            <input
+                type="text"
+                class="search-input"
+                placeholder="Rechercher une application, un fichier..."
+            >
+        </div>
+    </header>
+    <nav class="section nav" aria-label="Navigation principale" id="navigation"></nav>
+    <aside class="section test" id="section-sidebar"></aside>
+    <main class="section content" id="section-content" tabindex="-1"></main>
+    
+    <script src="icons.js" defer></script>
+    <script src="config.js" defer></script>
+    <script src="messages.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
